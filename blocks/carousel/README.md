@@ -14,6 +14,7 @@ The Carousel Block provides a responsive carousel/slider component for displayin
 - Pause on hover
 - Responsive design
 - Accessibility support
+- Blue headings, buttons, and pagination indicators with gold and cream accents
 
 ## Usage
 
